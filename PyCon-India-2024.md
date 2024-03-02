@@ -5,6 +5,7 @@
 ### Indian Python Mailing list
 
 * inpycon https://mail.python.org/mailman/listinfo/inpycon
+* inpycon-announce https://mail.python.org/mailman3/lists/inpycon-announce.python.org/
 * bangpypers https://mail.python.org/mailman/listinfo/bangpypers
 * chennaipy https://mail.python.org/mailman/listinfo/chennaipy
 * pydelhi https://mail.python.org/mailman/listinfo/ncr-python.in
@@ -14,8 +15,10 @@
 
 
 ### PSF Mailing list 
+*Note* Only for the major emails, consult the Chair, and Co-Chair before sending.
 
 * PSF Community https://mail.python.org/mailman3/lists/psf-community.python.org/
+* comp.lang.python.announce https://groups.google.com/g/comp.lang.python.announce/about
 
 ### Instructions
 
