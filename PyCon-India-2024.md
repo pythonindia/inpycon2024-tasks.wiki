@@ -16,3 +16,32 @@
 ### PSF Mailing list 
 
 * PSF Community psf-community@python.org
+
+### Instructions
+
+When sending the email. The following steps needs to be done
+
+- Draft the content and check the content is grammatically correct, and the wording is within the Code of Conduct (CoC)
+- The email should be sent in the following order
+```
+* Only To: inpycon
+* Send the all Indian Mailing list with then in CC. Add [X-POST] in subject.
+* Send to all non-Indian Mailing list seperately.
+```
+- Signature for the email
+```
+<Your Name>
+On behalf of PyCon India 2024 Team
+https://in.pycon.org/2024/
+```
+- Fill the following details in the given order 
+```
+  Fill the Subject -> 
+    Fill the Content -> 
+      Add the Signature ->
+        Check everything is proper, and all information are checked ->
+          Check the email is in plain text mode ->
+            Add the To/CC details (If sending to multiple list, then add [X-POST] to the Subject.)
+```
+
+#### Drafting the email
