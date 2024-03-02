@@ -37,6 +37,7 @@ When sending the email. The following steps needs to be done
 On behalf of PyCon India 2024 Team
 https://in.pycon.org/2024/
 ```
+
 - Fill the following details in the given order 
 ```
   Fill the Subject -> 
@@ -47,4 +48,3 @@ https://in.pycon.org/2024/
             Add the To/CC details (If sending to multiple list, then add [X-POST] to the Subject.)
 ```
 
-#### Drafting the email
