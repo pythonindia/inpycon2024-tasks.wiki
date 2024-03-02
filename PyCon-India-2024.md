@@ -4,7 +4,9 @@
 
 ### Indian Python Mailing list
 
-* inpycon https://mail.python.org/mailman/listinfo/inpycon inpycon@python.org
+* inpycon 
+  * https://mail.python.org/mailman/listinfo/inpycon
+  * inpycon@python.org
 * inpycon-announce https://mail.python.org/mailman3/lists/inpycon-announce.python.org/
 * bangpypers https://mail.python.org/mailman/listinfo/bangpypers
 * chennaipy https://mail.python.org/mailman/listinfo/chennaipy
