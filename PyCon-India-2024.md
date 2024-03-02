@@ -15,7 +15,7 @@
 
 ### PSF Mailing list 
 
-* PSF Community psf-community@python.org
+* PSF Community https://mail.python.org/mailman3/lists/psf-community.python.org/
 
 ### Instructions
 
